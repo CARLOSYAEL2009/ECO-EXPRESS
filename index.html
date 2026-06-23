@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Express | Productos Ecológicos a Granel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-leaf"></i> Eco-<span>Express</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="menu-hamburger" id="menu-hamburger" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content scroll-reveal">
+                <h1>Cuidar el planeta <br><span class="text-gradient">empieza en casa</span></h1>
+                <p>Descubre nuestra línea premium de productos de limpieza y cuidado personal 100% biodegradables a granel. Alta calidad sin generar desperdicios.</p>
+                <div class="hero-btns">
+                    <a href="#catalogo" class="btn btn-primary">Conoce nuestros productos</a>
+                    <a href="#nosotros" class="btn btn-secondary">Saber más</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper scroll-reveal">
+                <img src="https://images.unsplash.com/photo-1581781870027-04212e231e96?auto=format&fit=crop&w=800&q=80" alt="Productos Eco-Express" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Nuestra Historia</h2>
+                <p>Comprometidos con un futuro sostenible y libre de plásticos.</p>
+            </div>
+            <div class="nosotros-grid">
+                <div class="nosotros-info scroll-reveal">
+                    <h3>¿Quiénes somos?</h3>
+                    <p>Nacimos con la firme convicción de que los hábitos diarios pueden cambiar el rumbo del planeta. Eco-Express es el resultado de buscar una alternativa práctica, económica y sumamente efectiva frente a los químicos tradicionales de limpieza que dañan nuestros ecosistemas.</p>
+                </div>
+                <div class="nosotros-mvv scroll-reveal">
+                    <div class="mvv-card">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h4>Misión</h4>
+                        <p>Proveer soluciones de limpieza biodegradables de la más alta calidad a granel, eliminando envases de un solo uso.</p>
+                    </div>
+                    <div class="mvv-card">
+                        <i class="fa-solid fa-eye"></i>
+                        <h4>Visión</h4>
+                        <p>Ser la red de distribución ecológica a granel líder en la región, transformando el consumo masivo en un acto sostenible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section section-padding">
+        <div class="container stats-grid">
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="300">+0</div>
+                <div class="stat-label">Clientes Felices</div>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="40">+0</div>
+                <div class="stat-label">Productos Premium</div>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="98">0%</div>
+                <div class="stat-label">Satisfacción</div>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="5">+0</div>
+                <div class="stat-label">Años de Trayectoria</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalogo" class="catalogo-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Nuestro Catálogo</h2>
+                <p>Selecciona la categoría que buscas y descubre la revolución a granel.</p>
+            </div>
+            
+            <div class="filter-container scroll-reveal">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="limpieza">Hogar</button>
+                <button class="filter-btn" data-filter="personal">Cuidado Personal</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card scroll-reveal" data-category="limpieza">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=500&q=80" alt="Detergente Ecológico">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Hogar</span>
+                        <h3>🧴 Detergente Ecológico</h3>
+                        <p>Fórmula concentrada biodegradable que remueve manchas difíciles cuidando los tejidos y el agua.</p>
+                        <div class="product-meta">
+                            <span class="price">$45.00 / L</span>
+                            <button class="btn-card"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card scroll-reveal" data-category="personal">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?auto=format&fit=crop&w=500&q=80" alt="Jabón Líquido">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Personal</span>
+                        <h3>🌿 Jabón Líquido Biodegradable</h3>
+                        <p>Extractos naturales que limpian y humectan tu piel suavemente, libre de parabenos.</p>
+                        <div class="product-meta">
+                            <span class="price">$65.00 / L</span>
+                            <button class="btn-card"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card scroll-reveal" data-category="limpieza">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=500&q=80" alt="Limpiador Multiusos">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Hogar</span>
+                        <h3>🍋 Limpiador Multiusos</h3>
+                        <p>Poder desengrasante natural con aroma a cítricos. Ideal para cualquier tipo de superficie rígida.</p>
+                        <div class="product-meta">
+                            <span class="price">$38.00 / L</span>
+                            <button class="btn-card"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card scroll-reveal" data-category="limpieza">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=500&q=80" alt="Suavizante Ecológico">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-tag">Hogar</span>
+                        <h3>🪣 Suavizante Ecológico</h3>
+                        <p>Aporta suavidad incomparable a tus prendas sin dejar residuos tóxicos en las fibras.</p>
+                        <div class="product-meta">
+                            <span class="price">$42.00 / L</span>
+                            <button class="btn-card"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="beneficios-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Beneficios Eco-Express</h2>
+                <p>Pequeñas acciones colectivas que generan un impacto global masivo.</p>
+            </div>
+            <div class="beneficios-grid">
+                <div class="beneficio-item scroll-reveal">
+                    <div class="beneficio-icon"><i class="fa-solid fa-recycle"></i></div>
+                    <h3>♻️ 100% Ecológico</h3>
+                    <p>Fórmulas botánicas que no contaminan los mantos acuíferos al desecharse.</p>
+                </div>
+                <div class="beneficio-item scroll-reveal">
+                    <div class="beneficio-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>🚚 Entrega Rápida</h3>
+                    <p>Llevamos tus recargas directamente a tu domicilio o negocio de forma eficiente.</p>
+                </div>
+                <div class="beneficio-item scroll-reveal">
+                    <div class="beneficio-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>💚 Biodegradable</h3>
+                    <p>Descomposición orgánica acelerada que respira en sintonía con la naturaleza.</p>
+                </div>
+                <div class="beneficio-item scroll-reveal">
+                    <div class="beneficio-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3>🌎 Cuidado del Planeta</h3>
+                    <p>Reducción activa de la huella de carbono y de plásticos de un solo uso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="galeria-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Galeria Visual</h2>
+                <p>Conoce nuestras estaciones de llenado y procesos limpios.</p>
+            </div>
+            <div class="galeria-grid">
+                <div class="galeria-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Sostenibilidad">
+                </div>
+                <div class="galeria-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1607344645866-009c320c5ab8?auto=format&fit=crop&w=600&q=80" alt="Estación de llenado">
+                </div>
+                <div class="galeria-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=600&q=80" alt="Naturaleza pura">
+                </div>
+                <div class="galeria-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Estilo de vida sustentable">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonios-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>¿Qué dicen nuestros clientes?</h2>
+            </div>
+            <div class="slider-container scroll-reveal">
+                <div class="slider" id="testimonial-slider">
+                    <div class="slide active">
+                        <p class="testimonial-text">"El detergente para ropa es espectacular. Quita las manchas igual o mejor que las marcas comerciales de siempre, y me da una paz mental enorme saber que no daño el agua."</p>
+                        <h4 class="testimonial-author">- Valeria Mendoza</h4>
+                    </div>
+                    <div class="slide">
+                        <p class="testimonial-text">"Excelente atención y el concepto a granel funciona genial. Llevo mis propios botes y me ahorro muchísimo dinero mientras evito comprar más plástico."</p>
+                        <h4 class="testimonial-author">- Ricardo Anaya</h4>
+                    </div>
+                    <div class="slide">
+                        <p class="testimonial-text">"El limpiador multiusos de limón deja un aroma fresco increíble en toda la oficina. Toda la línea de Eco-Express es sumamente recomendable y corporativa."</p>
+                        <h4 class="testimonial-author">- Sofía Garza</h4>
+                    </div>
+                </div>
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section section-padding">
+        <div class="container close-container-md">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Todo lo que necesitas saber para unirte al cambio ecológico.</p>
+            </div>
+            <div class="accordion scroll-reveal">
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Cómo funciona la compra a granel? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Puedes traer tus propios envases limpios a nuestras sucursales o solicitar envases retornables en tus envíos a domicilio. Pesamos tu envase, lo rellenamos con el producto que elijas y solo pagas por los litros netos que consumes.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Tienen certificaciones ecológicas? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Sí, todas nuestras fórmulas cumplen estrictos procesos de degradabilidad biológica, garantizando que se disuelven de forma natural en menos de 28 días sin generar subproductos tóxicos.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Hacen envíos para negocios o industrias? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Por supuesto. Contamos con planes de distribución especial a gran escala para oficinas, restaurantes, gimnasios y colegios que buscan reducir su huella de carbono operacional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-section section-padding">
+        <div class="container">
+            <div class="section-title text-center scroll-reveal">
+                <h2>Contacto Directo</h2>
+                <p>Escríbenos y un asesor te atenderá a la brevedad.</p>
+            </div>
+            <div class="contact-wrapper scroll-reveal">
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="name" placeholder="Ej. Juan Pérez">
+                        <span class="error-msg"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="Ej. juan@correo.com">
+                        <span class="error-msg"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje / Requerimiento</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+                        <span class="error-msg"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                    <div id="form-success" class="form-success-msg">
+                        <i class="fa-solid fa-circle-check"></i> Mensaje enviado correctamente.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#" class="footer-logo"><i class="fa-solid fa-leaf"></i> Eco-<span>Express</span></a>
+                <p>Transformando el consumo diario hacia un modelo sustentable, limpio y eficiente.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto Corporativo</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Tecámac, Estado de México</p>
+                <p><i class="fa-solid fa-envelope"></i> contacto@ecoexpress.com</p>
+                <p><i class="fa-solid fa-phone"></i> +52 55 1234 5678</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Eco-Express. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <a href="https://wa.me/525512345678" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contacto por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
